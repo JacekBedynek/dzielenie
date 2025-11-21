@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabliczka Dzielenia do 100</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 50px;
+        }
+        input {
+            padding: 5px;
+            font-size: 16px;
+        }
+        p {
+            font-size: 20px;
+            color: blue;
+            font-weight: bold;
+        }
+        button {
+            padding: 10px;
+            font-size: 16px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+        div {
+            font-size: 18px;
+        }
+        #result {
+            margin-top: 15px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Tabliczka dzielenia do 100</h1>
+
+    <label for="questionLimit">Limit pytań:</label>
+    <input type="number" id="questionLimit" placeholder="np. 20">
+    <button id="setQuestionLimit">Ustaw limit pytań</button>
+
+    <br><br>
+
+    <h3>Statystyki</h3>
+    <div>Poprawne odpowiedzi: <span id="correctCount">0</span></div>
+    <div>Niepoprawne odpowiedzi: <span id="incorrectCount">0</span></div>
+
+    <br><br><br>
+
+    <p id="question"></p>
+
+    <br>
+
+    <input type="number" id="answer" placeholder="Wpisz odpowiedź">
+    <button id="submit">Sprawdź</button>
+
+    <p id="result"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
